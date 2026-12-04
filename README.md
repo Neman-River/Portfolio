@@ -57,11 +57,13 @@ This portfolio showcases a curated collection of Data Science and Data Analysis 
 - ## Statistics and Machine Learning
 
   - [Fraud Detection](https://github.com/Neman-River/Fraud-Detection-Revolut-). Fraud detection on Revolut-style transaction data.
-
-  - [Frequentist Statistics](https://github.com/Neman-River/statistics-notebooks). My statistics learning workspace covering descriptive statistics, probability theory, hypothesis testing, and inferential statistics through hands-on Jupyter notebooks.
-    
   - [Test Power Simulator](https://github.com/Neman-River/test_power_simulator). In this project I explore how sample size and real difference in analysing groups influence test sensitivity. [App](https://testpowersimulator.streamlit.app)
   - [Cookie Cats A/B Analysis](https://github.com/Neman-River/AB-Test_Cookie-Cats). Analyzed a mobile game retention experiment using both frequentist and Bayesian approaches. Compared day-1 and day-7 retention between two game gate positions using bootstrap confidence intervals and Beta-Binomial modeling.
+    
+  - [Statistical Learning by Stanford](https://github.com/Neman-River/ISL_labs). My practical learning path alongside Stanford's **Introduction to Statistical Learning (ISL)** course on edX. Working through the theory and labs in Python using [ISLP](https://www.statlearning.com/).
+  - [Frequentist Statistics](https://github.com/Neman-River/statistics-notebooks). My statistics learning workspace covering descriptive statistics, probability theory, hypothesis testing, and inferential statistics through hands-on Jupyter notebooks.
+
+
 
 - ##  **Bayesian Statistics**    
   - [Beta-Binomial Conjugate Model](https://github.com/Neman-River/beta-binomial-simulator). In this project I explored how Bayesian Statistics works with the Beta-Binomial family distribution. [App](https://beta-binomial-simulator.streamlit.app)
