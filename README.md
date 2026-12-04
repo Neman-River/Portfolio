@@ -85,7 +85,7 @@ This portfolio showcases a curated collection of Data Science and Data Analysis 
 ----
 # **Certificates**
 - Statistical Learning By Stanford Online:
-  - [Statistical Learning with Python] (https://courses.edx.org/certificates/ea9a4a5461d04e13b926192eed22c408?_gl=1*1h0fapw*_gcl_au*NzkxNjk5NjAzLjE3OTEwNDQzODM.*_ga*MTE5MTUxMzU2Mi4xNzkxMDQ0MzYy*_ga_D3KS4KMDT0*czE3OTY0MTAyNDYkbzEwMyRnMSR0MTc5NjQxMTA4MyRqNjAkbDAkaDA)
+  - [Statistical Learning with Python](https://courses.edx.org/certificates/ea9a4a5461d04e13b926192eed22c408?_gl=1*1h0fapw*_gcl_au*NzkxNjk5NjAzLjE3OTEwNDQzODM.*_ga*MTE5MTUxMzU2Mi4xNzkxMDQ0MzYy*_ga_D3KS4KMDT0*czE3OTY0MTAyNDYkbzEwMyRnMSR0MTc5NjQxMTA4MyRqNjAkbDAkaDA)
 
 
 - Machine Learning Specialization By DeepLearning.AI:
