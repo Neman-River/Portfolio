@@ -77,8 +77,9 @@ This portfolio showcases a curated collection of Data Science and Data Analysis 
 ----
 # **Core Competencies**
 
-- Methodologies: Time Series Analysis, Regression (Linear), Classification (Logistic Regression, K-Neighbors), Cluster analysis (k-means), CART (DT, RF, Boost), Anomaly detection (Gaussian), Dimensionality Reduction(PCA, t-SNE), A/B Experimentation/Bayesian statistics (familiar)
-- Languages: Python (pandas, numpy, sklearn, statsmodels, seaborn, matplotlib), R (tidyverse, fable, prophet, anomalize, ggplot2, plotly), SQL (joins, CTE, windows functions), C
+- Problems: Time Series Analysis, Regression, Classification, Cluster analysis, Anomaly detection, Dimensionality Reduction(PCA, t-SNE), A/B Experimentation.
+- Algorithms: Generative models (LDA, QDA, Naive Bayes), GLMs, Decision Trees, Bagging, Random Forest, Boosting, BART, PCA, t-SNE, K-means, Hierarchical Clustering, Deep Learning (CNN, RNN)    
+- Languages: Python (pandas, numpy, sklearn, statsmodels, seaborn, matplotlib, pytorch), R (tidyverse, fable, prophet, anomalize, ggplot2, plotly), SQL (joins, CTE, windows functions), C (familiar from the CS50 Harvard Course)
 - Visualisation: ShinyR, Streamlit
 - Tools: VS Code, PostgreSQL, Git, Flask, ChromaDB
 
